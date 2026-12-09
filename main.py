@@ -1,12 +1,14 @@
 import os
 
-ENTRY = 'Crack a jammy egg and a spoon of chili crisp into the hot broth, then finish with spring onion — silky yolk, smoky heat, and crunch turn instant noodles into a proper meal.'
+# Fixed entry text, revised for flavour and brevity.
+
+ENTRY = "Stir in chili crisp, a jammy egg, and torn nori, then finish with lime so the broth tastes like it simmered all day."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
